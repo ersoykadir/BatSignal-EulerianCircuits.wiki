@@ -9,6 +9,8 @@ E-mail:   [kadir.rsy@gmail.com](mailto:kadir.rsy@gmail.com)
 
 Github:   [ersoykadir](https://github.com/ersoykadir)
 
+<br clear="left"/>
+
 ## Programming Languages
 
 * Python
@@ -16,6 +18,3 @@ Github:   [ersoykadir](https://github.com/ersoykadir)
 * C
 * C++
 * Html, CSS
-
-<br clear="left"/>
-
