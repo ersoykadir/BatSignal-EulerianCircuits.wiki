@@ -1,29 +1,21 @@
+<img align="left" src="https://user-images.githubusercontent.com/49765256/156887131-8096b5b3-6d77-4bdd-a7d9-aa020e671abd.png" width=15% height=10%>
+
 ## About
-Hello, world! I'm Nurlan Dadashov. I'm a Junior Computer Engineering student in Boğaziçi University and a member of the 3rd Group in CmpE352 (Spring 2022). I'm a Frontend Developer.
-
-## Skills
-
-* JavaScript
-   * React, Redux, Next.js, jQuery, Node.js
-* Python
-   * Pytorch, numpy, pandas, matplotlib 
-* Databases
-   * SQL, PostgreSQL, Firebase
-* HTML, CSS (SCSS)
-* Java, C++, C
-
-## Interests
-
-* Frontend Development
-* Backend Development
-* Database Management
+Hello! I am Kadir Ersoy, a 3rd year Computer Engineering student in Bogazici University. I also pursue a second major in Physics.
 
 ## Contact
 
-e-mail:   [nurlandadashov02@gmail.com](mailto:nurlandadashov02@gmail.com)
+E-mail:   [kadir.rsy@gmail.com](mailto:kadir.rsy@gmail.com)
 
-website:  [nurlan.tech](https://nurlan.tech/)
+Github:   [ersoykadir](https://github.com/ersoykadir)
 
-github:   [nurlandadashov02](https://github.com/nurlandadashov02)
+## Programming Languages
 
-linkedin: [nurlan-dadashov](https://www.linkedin.com/in/nurlan-dadashov)
+* Python
+* Java
+* C
+* C++
+* Html, CSS
+
+<br clear="left"/>
+
